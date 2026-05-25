@@ -1,0 +1,248 @@
+/* --- CONFIGURATION DES COULEURS --- */
+:root {
+    --bg-dark: #0a0b0d;
+    --card-bg: #14161a;
+    --accent: #00ff66; /* Vert HEL */
+    --accent-dim: rgba(0, 255, 102, 0.1);
+    --text-main: #e0e0e0;
+    --text-dim: #666;
+    --border: #1f2229;
+    --danger: #ff4444;
+}
+
+/* --- BASE & THEME --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.tactical-theme {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    height: 100vh;
+    overflow: auto;
+}
+
+.ui-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* --- HEADER TACTIQUE --- */
+.tactical-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #0d0f12;
+    border-bottom: 1px solid var(--border);
+}
+
+.version-tag { color: var(--accent); font-family: monospace; font-size: 0.8rem; margin-left: 10px; }
+
+.admin-btn {
+    text-decoration: none;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    border: 1px solid var(--border);
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.admin-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent-dim);
+}
+
+/* --- FEED DE DISCUSSION --- */
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.message-feed {
+    overflow-y: auto;
+    max-height: 70vh;
+}
+
+.admin-view {
+    overflow-y: auto;
+}
+
+
+.status-msg { color: var(--text-dim); font-family: monospace; font-size: 0.9rem; text-align: center; margin-top: 50px; }
+
+.chat-row { display: flex; margin-bottom: 20px; }
+.user-row { justify-content: flex-end; }
+
+.bubble {
+    padding: 15px 20px;
+    border-radius: 10px;
+    max-width: 70%;
+    line-height: 1.5;
+}
+
+.user-bubble { background: #23272e; border: 1px solid #2f353f; }
+.agent-bubble { 
+    background: var(--card-bg); 
+    border: 1px solid var(--accent); 
+    box-shadow: 0 0 15px rgba(0, 255, 102, 0.05); 
+}
+
+.agent-id { color: var(--accent); font-weight: bold; display: block; margin-bottom: 10px; }
+
+/* --- SELECTEUR D'AGENTS (FIXÉ) --- */
+.agent-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.agent-selector input[type="radio"] { display: none; }
+
+.agent-selector label {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: var(--text-dim);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* État maintenu/actif */
+.agent-selector input[type="radio"]:checked + label {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-dim);
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.1);
+}
+
+/* --- ZONE D'ENTRÉE --- */
+.input-area {
+    background: #0d0f12;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.input-wrapper { display: flex; gap: 15px; }
+
+input[type="text"] {
+    flex: 1;
+    background: #1a1d23;
+    border: 1px solid #2a2f38;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+input[type="text"]:focus { border-color: var(--accent); }
+
+.send-btn {
+    background: var(--accent);
+    border: none;
+    padding: 0 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+/* --- VUE ADMIN --- */
+.admin-view .tactical-header { border-bottom: 1px solid #ff444433; }
+.danger { color: var(--danger); border: 1px solid var(--danger); padding: 2px 5px; font-size: 0.7rem; margin-left: 10px; }
+
+.tactical-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tactical-table th {
+    text-align: left;
+    color: var(--text-dim);
+    font-size: 0.7rem;
+    padding: 15px;
+    border-bottom: 2px solid var(--border);
+}
+
+.tactical-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border);
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+.dim { color: #444; }
+.status-cell { color: var(--accent); font-weight: bold; }
+
+.reset-btn {
+    background: transparent; /* Enlève le fond blanc */
+    color: var(--text-dim);  /* Gris par défaut */
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.reset-btn:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center; /* Aligne parfaitement le logo et INFO verticalement */
+    gap: 15px;
+}
+
+.hel-logo {
+    height: 60px;       /* Ajuste cette valeur pour agrandir le logo */
+    width: auto;        /* Garde les proportions */
+    filter: drop-shadow(0 0 5px rgba(0, 255, 102, 0.2)); /* Optionnel : lueur verte */
+}
+
+.version-tag {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 1.1rem; /* Pour que "INFO" soit plus lisible */
+}
+
+/* Transforme le lien en bouton tactique */
+.t-btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 20px;
+    background: transparent;
+    color: #ff00ff; 
+    border: 1px solid #ff00ff;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.t-btn:hover {
+    background: rgba(255, 0, 255, 0.1); /* Fond rose très léger */
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.3); /* Effet néon */
+    transform: translateY(-2px); /* Petit saut au survol */
+}

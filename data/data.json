@@ -1,0 +1,360 @@
+{
+  "departement": "Sciences et Techniques",
+  "formation": {
+    "nom": "Bachelier en informatique",
+    "orientation": "Technologies de l'informatique",
+    "code_programme": "TBINFO01_C",
+    "description_longue": "Formation de type court (3 ans) axée sur la pratique informatique et électronique, préparant aux défis technologiques modernes au sein du Département des Sciences et Techniques de la HEL.",
+    "duree": "3 ans (180 Crédits ECTS)",
+    "structure": "Le programme est divisé en 3 blocs. Les deux premiers blocs constituent un tronc commun solide en programmation, réseaux et électronique. Le bloc 3 permet une spécialisation via des options spécifiques."
+  },
+
+  "points_forts": [
+    "Formation polyvalente : équilibre Hardware (électronique) et Software (programmation).",
+    "Qualité de l'encadrement : climat relationnel de proximité.",
+    "Laboratoires de pointe : équipements modernes pour la pratique.",
+    "Insertion facilitée : nombreuses offres de stages et localisation stratégique."
+  ],
+
+  "metiers_et_debouches": {
+    "secteurs": ["Télécoms", "Secteur bancaire", "Hôpitaux", "Administrations publiques", "PME technologiques", "Enseignement (via titre pédagogique)"],
+    "fonctions": [
+      "Administrateur systèmes et réseaux",
+      "Développeur d'applications (Web, Mobile, Windows)",
+      "Gestionnaire de bases de données",
+      "Expert en IoT (Internet des Objets)",
+      "Consultant IT et Chef de projet",
+      "Technico-commercial"
+    ],
+    "exemples_tfe": [
+      "Déploiement et monitoring d'un ERP",
+      "Développement d'applications Web interactives",
+      "Mise en œuvre de passerelles domotiques (ex: Opéra Royal de Wallonie)"
+    ]
+  },
+
+  "programme_detaille": {
+    "bloc1": {
+      "titre": "Bloc 1 - Fondamentaux",
+      "cours_cles": [
+        "Programmation & Algorithmique ",
+        "Conception de sites web statiques",
+        "Architecture et fonctionnement des systèmes",
+        "Électronique numérique et analogique",
+        "Mathématiques appliquées et Électricité",
+        "Systèmes d'exploitation",
+        "Réseaux (Introduction)"
+      ]
+    },
+    "bloc2": {
+      "titre": "Bloc 2 - Approfondissement",
+      "cours_cles": [
+        "Analyse et gestion de bases de données (SQL/SGBD)",
+        "Programmation Orientée Objet (Java/C#)",
+        "Programmation Évènementielle",
+        "Intelligence Artificielle (Introduction)",
+        "Technologie du Cloud (AWS Services)",
+        "Systèmes automatisés de production",
+        "Acquisition et transmission de données",
+        "Réseaux (Suite Bloc 1)"
+      ]
+    },
+    "bloc3": {
+      "titre": "Bloc 3 - Spécialisation et Professionnalisation",
+      "options": [
+        {
+          "nom": "Réseaux",
+          "focus": "Architecture avancée des réseaux (9 crédits)"
+        },
+        {
+          "nom": "Microinformatique embarquée",
+          "focus": "Conception hardware et software pour systèmes embarqués (9 crédits)"
+        },
+        {
+          "nom": "Programmation client-serveur",
+          "focus": "Développement d'applications distribuées complexes (9 crédits)"
+        }
+      ],
+      "obligatoire": [
+        "Sécurité informatique",
+        "Installation et maintenance de serveurs",
+        "Conception de sites web interactifs & IA",
+        "Stage en entreprise ",
+        "Travail de Fin d'Études - TFE"
+      ]
+    }
+  },
+
+  "unites_enseignement": {
+    "Bloc_1": [
+      {"matiere": "Conception web statique", "prof": "Sophie Donkeng", "credits": 3},
+      {"matiere": "Programmation Théorie", "prof": "Roch LABEYE / Nazmi Ongun", "credits": 6},
+      {"matiere": "Programmation Laboratoire", "prof": "Nazmi Ongun", "credits": 5},
+      {"matiere": "Architecture systèmes", "prof": "Sophie Donkeng", "credits": 6},
+      {"matiere": "Electronique numérique ", "prof": "Cindy Gabrielle", "credits": 2},
+      {"matiere": "Electricité appliquée ", "prof": "Jonathan NZISABIRA /  Gilles MARTIN / Sandrine CALOMME /  Jean-François JAMART", "credits": 8},
+      {"matiere": "Système d'exploitation", "prof": "Anne Comhaire", "credits": 2},
+      {"matiere": "Électronique numérique", "prof": "Sandrine Calomme", "credits": 3},
+      {"matiere": "Électronique numérique Labo", "prof": "Fabrice JEROME", "credits": 3},
+      {"matiere": "Electronique analogique théorie", "prof": "Gilles Martin / Marc Grava", "credits": 6},
+      {"matiere": "Electronique analogique Labo", "prof": "Marc Grava", "credits": 2},
+      {"matiere": "Système d'exploitation ", "prof": "Nazmi Ongun", "credits": 2},
+      {"matiere": "Electronique - Projet", "prof": "Jean-François JAMART", "credits": 4},
+      {"matiere": "Electronique - Projet", "prof": "Jean-François JAMART", "credits": 4},
+      {"matiere": "Réseaux ", "prof": "Sandrine Calomme", "credits": 2},
+      {"matiere": "Système d'exploitation approche propriétaire - Laboratoire", "prof": "Anne COMHAIRE", "credits": 2}
+    ],
+    "Bloc_2": [
+      {"matiere": "Bases de données (SGBD)", "prof": "Roch Labeye", "credits": 5},
+      {"matiere": "Programmation Orientée Objet", "prof": "Anne Comhaire", "credits": 3},
+      {"matiere": "Intelligence Artificielle", "prof": "Nazmi Ongun", "credits": 2},
+      {"matiere": "Anglais technique", "prof": "Fanny GREGOIRE", "credits": 2},
+      {"matiere": "Systèmes d'exploitation - Théorie", "prof": "Anne COMHAIRE", "credits": 2},
+      {"matiere": "Système d'exploitation - Laboratoire ", "prof": "Anne COMHAIRE/Nazmi Ongun", "credits": 2},
+      {"matiere": "Electronique - Projet", "prof": "Fabrice JEROME", "credits": 3},
+      {"matiere": "Electronique appliquée", "prof": "Sophie Donkeng", "credits": 4},
+      {"matiere": "Systèmes automatisés de production", "prof": "Pierre-Philippe HARDY", "credits": 3},
+      {"matiere": "Outils logiciels en statistique descriptive", "prof": "Fanny GREGOIRE", "credits": 2},
+      {"matiere": "Acquisition et transmissions de données", "prof": "Abdel HEDIA", "credits": 6},
+      {"matiere": "Cloud (AWS)", "prof": "Roch Labeye", "credits": 2},
+      {"matiere": "Systèmes d'exploitation - Théorie ", "prof": "Anne COMHAIRE", "credits": 2},
+      {"matiere": "Systèmes d'exploitation - Laboratoire ", "prof": "Anne COMHAIRE/Nazmi Ongun", "credits": 2},
+      {"matiere": "Techniques informatiques", "prof": "Gilles Martin", "credits": 3},
+      {"matiere": " Programmation évènementielle ", "prof": "Roch Labeye", "credits": 7},
+      {"matiere": "Architecture et fonctionnement des processeurs ", "prof": "Sophie DONKENG", "credits": 2},
+      {"matiere": "Réseaux ", "prof": "Sandrine Calomme", "credits": 4}
+   ],  
+    "Bloc_3": [
+      {"matiere": "Sécurité informatique", "prof": "Sandrine Calomme", "credits": 2},
+      {"matiere": "Systèmes automatisés de production", "prof": "Pierre-Philippe HARDY", "credits": 3},
+      {"matiere": "Electronique - Projet", "prof": "Fabrice JEROME", "credits": 5},
+      {"matiere": "Programmation", "prof": "Sandrine Calomme", "credits": 4},
+      {"matiere": "Conception de sites web", "prof": "Nazmi Ongun", "credits": 4},
+      {"matiere": "Serveurs (Open Source/Propriétaire)", "prof": "Abdel Hedia / Sandrine Calomme", "credits": 3},
+      {"matiere": "Stage & TFE", "prof": "Gilles Martin (Coordination)", "credits": 30},
+      {"matiere": "Cours au choix:Réseaux/Microinformatique embarquée/Progammation client-serveur", "prof": "Sandrine Calomme/Gilles MARTIN/Abdel HEDIA/Nazmi ONGUN/Anne COMHAIRE", "credits": 9}
+    ]
+  },
+  "corps_enseignant": {
+    "Roch_Labeye": {
+      "nom": "Roch Labeye",
+      "matieres": ["Algorithmique", "Analyse et gestion de bases de données", "Programmation évènementielle", "Technologie du cloud (AWS)", "Complément de programmation"]
+
+    },
+    "Nazmi_Ongun": {
+      "nom": "Nazmi Ongun",
+      "matieres": ["Programmation (Théorie & Labo)", "Systèmes d'exploitation Open Source", "Intelligence Artificielle", "Conception de sites web interactifs", "Programmation client-serveur"]
+
+    },
+    "Sophie_Donkeng": {
+      "nom": "Sophie Donkeng",
+      "matieres": ["Conception de sites web statiques", "Architecture et fonctionnement des systèmes", "Architecture et fonctionnement des processeurs", "Électronique appliquée"]
+    },
+    "Sandrine_Calomme": {
+      "nom": "Sandrine Calomme",
+      "matieres": ["Électronique numérique", "Mathématiques appliquées", "Réseaux", "Sécurité informatique", "Installation et maintenance de serveur"]
+    },
+    "Anne_Comhairre": {
+      "nom": "Anne Comhaire",
+      "matieres": ["Systèmes d'exploitation", "Programmation orientée objet", "Programmation client-serveur"]
+
+    },
+    "Fabrice_Jerome": {
+      "nom": "Fabrice Jerome",
+      "matieres": ["Électronique numérique", "Montage PC", "Cartes électroniques CMS", "Méthodologie du hardware"]
+
+    },
+    "Gilles_Martin": {
+      "nom": "Gilles Martin",
+      "matieres": ["Électricité appliquée", "Électronique analogique", "Techniques informatiques", "Microinformatique embarquée"]
+    }
+  },
+
+  "faq": [
+    {
+      "question": "Quels sont les langages programmation vus en Bloc 1 ?",
+      "response": "En Bloc 1, l'accent est mis sur l'algorithmique et la programmation de base, ainsi que sur la création de sites web statiques (HTML/CSS)."
+    },
+    {
+      "question": "Apprend-on l'intelligence artificielle à la HEL ?",
+      "response": "Oui, un cours spécifique d'Intelligence Artificielle est dispensé dès le Bloc 2 (24h), et l'intégration de l'IA dans le web est approfondie en Bloc 3."
+    },
+    {
+      "question": "Quelles sont les options de spécialisation en 3ème année ?",
+      "response": "En Bloc 3, vous pouvez choisir entre trois orientations : Réseaux, Microinformatique embarquée ou Programmation client-serveur."
+    },
+    {
+      "question": "Quelle est l'importance du stage dans le cursus ?",
+      "response": "Le stage est crucial : il se déroule au deuxième quadrimestre du Bloc 3 et représente 13 crédits, couplé au TFE qui en représente 17, soit la majorité de votre dernière année."
+    },
+    {
+      "question": "Qui enseigne l'Intelligence Artificielle ?",
+      "response": "C'est Nazmi Ongun qui dispense les cours d'Intelligence Artificielle au Département Sciences et Techniques."
+    },
+    {
+      "question": "Quels cours donne Roch Labeye ?",
+      "response": "Roch Labeye enseigne l'Algorithmique, la gestion des Bases de données, le Cloud (AWS) et la programmation évènementielle."
+    },
+    {
+      "question": "Qui s'occupe de la partie Réseaux et Sécurité ?",
+      "response": "Sandrine Calomme est la référente pour les cours de Réseaux, de Sécurité informatique et de Mathématiques appliquées."
+    },
+    {
+      "question": "Est-ce que je trouverai facilement du travail après la HEL ?",
+      "response": "Oui ! Le diplôme en Technologies de l'informatique à la HEL est reconnu comme une profession en pénurie. L'emploi est assuré dans des domaines comme les réseaux, le développement ou les systèmes embarqués."
+    },
+    {
+      "question": "Quel type de projets fait-on pour le TFE ?",
+      "response": "Les projets sont très concrets. Par exemple, des étudiants ont travaillé sur la refonte d'intranets, le monitoring d'ERP ou des systèmes de gestion d'éclairage pour l'Opéra de Wallonie."
+    },
+    {
+      "question": "Quelles sont les opportunités de carrière ?",
+      "response": "Vous pouvez devenir administrateur réseau, développeur IoT, consultant IT ou même travailler dans l'électronique médicale et la défense."
+    },
+    {
+      "question": "C'est quoi le bachelier en informatique à la HEL ?",
+      "response": "Le Bachelier en informatique (Technologies de l'informatique) est une formation de type court (3 ans / 180 ECTS) axée sur la pratique, le hardware (électronique) et le software (programmation) au sein du Département des Sciences et Techniques."
+    },
+    {
+      "question": "Quelle est la durée des études et les crédits ECTS ?",
+      "response": "Le cursus dure 3 ans, divisé en 3 blocs. Chaque année compte 60 crédits, pour un total de 180 crédits ECTS pour l'obtention du diplôme."
+    },
+    {
+      "question": "Qui enseigne l'Intelligence Artificielle ?",
+      "response": "Les cours d'Intelligence Artificielle (Introduction en Bloc 2 et spécialisation en Bloc 3) sont dispensés par Nazmi Ongun."
+    },
+    {
+      "question": "Quels sont les cours donnés par Roch Labeye ?",
+      "response": "Roch Labeye est titulaire des cours d'Algorithmique, d'Analyse et gestion de bases de données (SQL), de Programmation évènementielle et de Technologie du Cloud (AWS)."
+    },
+    {
+      "question": "Qui s'occupe des cours de réseaux et de sécurité ?",
+      "response": "Sandrine Calomme est la professeure titulaire pour les cours de Réseaux, de Sécurité informatique, de Mathématiques appliquées et de Maintenance de serveurs."
+    },
+    {
+      "question": "Que donne Sophie Donkeng comme cours ?",
+      "response": "Sophie Donkeng enseigne la Conception de sites web statiques, l'Architecture et fonctionnement des systèmes/processeurs ainsi que l'Électronique appliquée."
+    },
+    {
+      "question": "Quels sont les cours fondamentaux du Bloc 1 ?",
+      "response": "Le Bloc 1 se concentre sur la Programmation & Algorithmique, le Web statique, l'Architecture des systèmes, l'Électronique et les Systèmes d'exploitation."
+    },
+    {
+      "question": "Quelles sont les options de spécialisation en Bloc 3 ?",
+      "response": "En troisième année, les étudiants choisissent entre trois options : Réseaux, Microinformatique embarquée ou Programmation client-serveur."
+    },
+    {
+      "question": "Combien de crédits vaut le Stage et le TFE ?",
+      "response": "Le Stage en entreprise et le Travail de Fin d'Études (TFE) représentent ensemble 30 crédits ECTS en Bloc 3 (13 pour le stage, 17 pour le TFE)."
+    },
+    {
+      "question": "Quels métiers peut-on faire après le diplôme ?",
+      "response": "Les diplômés deviennent Administrateur systèmes/réseaux, Développeur (Web, Mobile, Java/C#), Expert IoT, Consultant IT ou Gestionnaire de bases de données."
+    },
+    {
+      "question": "Y a-t-il beaucoup d'offres d'emploi après la HEL ?",
+      "response": "Oui, le métier est considéré comme une profession en pénurie. L'insertion est facilitée par la localisation stratégique de l'école et la qualité des laboratoires de pointe."
+    },
+    {
+      "question": "Quels sont les exemples de sujets de TFE ?",
+      "response": "Parmi les exemples concrets : le monitoring d'un ERP, le développement d'applications web interactives ou la domotique pour l'Opéra Royal de Wallonie."
+    },
+    {
+      "question": "Qui donne le cours de Programmation en Bloc 1 ?",
+      "response": "La théorie de la programmation est assurée par Roch Labeye et Nazmi Ongun. Les laboratoires sont encadrés par Nazmi Ongun."
+    },
+    {
+      "question": "Quelles sont les technologies Cloud étudiées ?",
+      "response": "Le programme inclut l'étude des services AWS (Amazon Web Services) sous la direction de Roch Labeye en Bloc 2."
+    },
+    {
+      "question": "Quels sont les points forts de la formation ?",
+      "response": "La formation se distingue par son équilibre Hardware/Software, son encadrement de proximité, ses équipements modernes et son excellente insertion professionnelle."
+    }
+  ],
+
+  "reponses_contextuelles": [
+    {
+      "intent": "cours programmation langages code algorithmique python java csharp dev",
+      "response": "Le cursus propose une progression complète : Algorithmique en Bloc 1, Programmation Orientée Objet (Java/C#) et Évènementielle en Bloc 2, et Développement Client-Serveur complexe en Bloc 3."
+    },
+    {
+      "intent": "electronique hardware cartes composants soudure arduino microcontrôleur numérique analogique",
+      "response": "Le Département Sciences et Techniques se distingue par sa forte dimension hardware : électronique numérique, analogique, systèmes automatisés et projets de CAO de circuits imprimés dès le Bloc 1."
+    },
+    {
+      "intent": "cloud aws infrastructure amazon services virtualisation deploiement",
+      "response": "La formation intègre les technologies Cloud dominantes, notamment l'étude et le déploiement de services AWS (Amazon Web Services) en Bloc 2 pour répondre aux exigences du marché IT."
+    },
+    {
+      "intent": "reseaux serveurs maintenance cisco switch routage infrastructure installation",
+      "response": "Le cursus couvre les réseaux du Bloc 1 au Bloc 3 : de l'initiation au routage avancé, incluant la maintenance de serveurs propriétaires (Windows) et Open Source (Linux)."
+    },
+    {
+      "intent": "professeur enseignant titulaire responsable equipe pedagogue encadrement",
+      "response": "L'équipe pédagogique est composée d'experts du terrain : Roch Labeye (Cloud/Dev), Nazmi Ongun (IA/Web), Sandrine Calomme (Réseaux/Sécurité), Sophie Donkeng (Architecture) et Gilles Martin (Électronique)."
+    },
+    {
+      "intent": "matiere cours branche module cours_cles grille horaire programme",
+      "response": "Le programme HEL est un équilibre unique entre Software (Développement web/mobile, IA, Bases de données) et Hardware (Électronique, IoT, Systèmes embarqués) sur 3 blocs."
+    },
+    {
+      "intent": "securite hacking firewall protection cybersecurite cryptographie",
+      "response": "La sécurité informatique est un pilier du Bloc 3, abordant la protection des infrastructures, la sécurisation des serveurs et les protocoles de communication sécurisés."
+    },
+    {
+      "intent": "stage entreprise tfe travail fin etudes memoire milieu professionnel",
+      "response": "Le Bloc 3 est dédié à la professionnalisation : un stage de 13 crédits en entreprise et un TFE de 17 crédits permettent une immersion totale avant l'obtention du diplôme."
+    },
+    {
+      "intent": "ia intelligence artificielle machine learning neurones data",
+      "response": "L'IA est abordée dès le Bloc 2 (Introduction) et approfondie en Bloc 3, notamment à travers son intégration dans le développement web et les applications intelligentes."
+    },
+    {
+      "intent": "metiers debouches carriere emploi travail futur consultant developpeur admin",
+      "response": "Les débouchés sont vastes : Administrateur systèmes, Développeur d'applications, Expert IoT, Consultant Cloud ou Chef de projet IT. C'est une profession en pénurie avec 100% d'emploi."
+    },
+    {
+      "intent": "iot objets connectés domotique capteurs embarqué",
+      "response": "La spécialisation en microinformatique embarquée et les cours d'acquisition de données préparent les étudiants à devenir des experts en Internet des Objets (IoT)."
+    },
+    {
+      "intent": "web site html css interactif dynamique frontend backend",
+      "response": "Le développement Web évolue sur 3 ans : du site statique en Bloc 1 aux applications web interactives et complexes intégrant l'IA en Bloc 3."
+    },
+    {
+      "intent": "mathématiques electricité physique calcul logique",
+      "response": "Les sciences appliquées (Mathématiques et Électricité) sont intégrées au Bloc 1 pour fournir les bases nécessaires à la compréhension de l'électronique et de l'informatique théorique."
+    },
+    {
+      "intent": "base de données sql sgbd stockage requete manipulation",
+      "response": "L'analyse et la gestion de bases de données (SQL/SGBD) sont enseignées par Roch Labeye en Bloc 2, constituant une compétence clé pour tout futur développeur."
+    }
+  ],
+  "administration_et_vie": [
+    {
+      "intent": "inscription s'inscrire dossier admission frais minerval conditions",
+      "response": "Les inscriptions se font via le portail en ligne de la HEL ou au secrétariat du Campus. Il faut fournir une copie du diplôme secondaire, une preuve d'identité et s'acquitter du minerval (frais d'inscription) avant le 31 octobre."
+    },
+    {
+      "intent": "localisation adresse campus ou se trouve ecole trajet bus train acces",
+      "response": "Le Département Sciences et Techniques est situé a la Rue de Londres 24/27, 4020 Liège. Il est facilement accessible en train (Gare des Guillemins à 10 min) et en bus (lignes 4, 26, 31)."
+    },
+    {
+      "intent": "vie etudiante cafeteria manger repas sandwich repos detente",
+      "response": "Le campus dispose d'une cafétéria proposant des sandwichs, des plats froids et des boissons à prix étudiant. Des espaces de détente et une bibliothèque sont également accessibles entre les cours."
+    },
+    {
+      "intent": "horaire calendrier examens vacances rentree bloque",
+      "response": "L'année académique commence mi-septembre. Les examens se déroulent en deux sessions principales : janvier et juin, avec une session de rattrapage en août/septembre."
+    },
+    {
+      "intent": "logement kot etudiant louer chambre liege",
+      "response": "La ville de Liège offre de nombreuses possibilités de kots (logements étudiants) à proximité du Quai Gloesener. Le service social de la HEL peut vous aider dans vos recherches de logement."
+    },
+    {
+      "intent": "ordinateur pc portable materiel requis configuration windows linux",
+      "response": "Un ordinateur portable est indispensable dès le Bloc 1. Nous recommandons au minimum 16Go de RAM et un SSD pour faire tourner confortablement les machines virtuelles et les environnements de développement (IDE)."
+    }
+  ]
+}

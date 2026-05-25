@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>HEL_IA</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="tactical-theme">
+    <div class="ui-wrapper">
+        <header class="tactical-header">
+            <div class="logo-area">
+                <img src="{{ url_for('static', filename='Logo-HEL-Futurist.PNG') }}" alt="Logo HEL" class="hel-logo">
+                <span class="version-tag">INFO</span>
+            </div>
+            
+            <nav class="tactical-nav">
+                <a href="/admin" class="admin-btn">
+                    <span class="icon">⚙</span> Partie Admin
+                </a>
+            </nav>
+        </header>
+
+        <main class="chat-container">
+            <div class="message-feed">
+                {% if not history %}
+                   <div class="status-msg">>> AGENT EN ATTENTE DE QUESTION</div>
+                {% endif %}
+                
+                {% for msg in history %}
+
+                   <!-- QUESTION -->
+                    <div class="chat-row user-row">
+                        <div class="bubble user-bubble">
+                             {{ msg.question }}
+                        </div>
+                    </div>
+
+                   <!-- REPONSE -->
+                   <div class="chat-row agent-row">
+                        <div class="bubble agent-bubble">
+                            <small class="agent-id">[{{ msg.agent }}]</small>
+                            <p>{{ msg.answer }}</p>
+                        </div>
+                    </div>
+
+                {% endfor %}
+
+
+            </div>
+
+            <form action="/ask" method="POST" class="input-area">
+                <div class="agent-selector">
+                    <input type="radio" name="mode" value="orchestreur" id="m1"
+                    {% if mode == 'orchestreur' or not mode %}checked{% endif %}>
+                    <label for="m1">AGENT ORCHESTRATEUR</label>
+
+                    <input type="radio" name="mode" value="principal" id="m2"
+                    {% if mode == 'hel' %}checked{% endif %}>
+                    <label for="m2">AGENT IA HEL</label>
+
+                    <input type="radio" name="mode" value="ollama" id="m3"
+                    {% if mode == 'ollama' %}checked{% endif %}>
+                    <label for="m3">AGENT OLLAMA</label>
+
+                </div>
+
+                <div class="input-wrapper">
+                    <input type="text" name="query" placeholder="En attente de questions..." required autofocus autocomplete="off">
+                    <button type="submit" class="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" /></svg>
+                    </button>
+                </div>
+            </form>
+            <form action="/reset" method="POST" style="padding:10px;"> 
+                <button type="submit" class="admin-btn">RESET CONVERSATION</button> 
+            </form>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>HEL_OS(LOG)</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="tactical-theme admin-view">
+    <div class="ui-wrapper">
+        <header class="tactical-header">
+            <div class="logo-area">
+                <img src="{{ url_for('static', filename='Logo-HEL-Futurist.PNG') }}" alt="Logo HEL" class="hel-logo">
+                <span class="version-tag">INFO</span>
+            </div>
+            <a href="/" class="t-btn">BACK_AGENTS</a>
+        </header>
+
+        <div class="log-grid">
+            <table class="tactical-table">
+                <thead>
+                    <tr>
+                        <th>TIMESTAMP</th>
+                        <th>VECTOR_INPUT</th>
+                        <th>MODE_SELECTOR</th>
+                        <th>ACTIVE_AGENT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for log in logs %}
+                    <tr>
+                        <td class="dim">{{ log[0] }}</td>
+                        <td>{{ log[1] }}</td>
+                        <td class="dim">{{ log[2]|upper }}</td>
+                        <td class="status-cell">{{ log[3] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
